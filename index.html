@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Alcancía Digital</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Alcancía Digital</h1>
+        
+        <div class="saldo" id="saldo">$0</div>
+        
+        <h3>Meter dinero:</h3>
+        <div class="monedas">
+            <button class="moneda" onclick="meterDinero(1)">$1</button>
+            <button class="moneda" onclick="meterDinero(2)">$2</button>
+            <button class="moneda" onclick="meterDinero(5)">$5</button>
+            <button class="moneda" onclick="meterDinero(10)">$10</button>
+            <button class="moneda" onclick="meterDinero(20)">$20</button>
+            <button class="moneda" onclick="meterDinero(50)">$50</button>
+            <button class="moneda" onclick="meterDinero(100)">$100</button>
+            <button class="moneda" onclick="meterDinero(200)">$200</button>
+            <button class="moneda" onclick="meterDinero(500)">$500</button>
+        </div>
+        
+        <div class="acciones">
+            <h3>Sacar dinero:</h3>
+            <input type="number" id="cantidadRetirar" placeholder="Cantidad a retirar" min="1">
+            <button onclick="sacarDinero()">Sacar</button>
+        </div>
+        
+        <div class="acciones">
+            <button onclick="guardarEnLocalStorage()">Guardar en LocalStorage</button>
+            <button onclick="cargarDesdeLocalStorage()">Cargar desde LocalStorage</button>
+            <button onclick="limpiarTodo()" style="background: #e7b9b6;">Limpiar Todo</button>
+        </div>
+        
+        <div class="movimientos">
+            <h3>Historial de movimientos:</h3>
+            <div id="historial"></div>
+        </div>
+    </div>
+
+    <script src="js/alcanciaScript.js"></script>
+</body>
+</html>

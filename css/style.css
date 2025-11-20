@@ -1,0 +1,90 @@
+
+body {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+        }
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-image: url('../images/okane.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+h1::before {
+    content: '';
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-image: url('../images/cochon.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.container {
+    background: rgb(255, 239, 243);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+ .monedas {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+.moneda {
+            padding: 15px;
+            background: #d4c3d6;
+            color: rgb(86, 86, 86);
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .moneda:hover {
+            background: #f0d9ae;
+        }
+        .acciones {
+            margin: 20px 0;
+        }
+        input, button {
+            padding: 10px;
+            margin: 5px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        button {
+            background: #deeedd;
+            color: rgb(75, 75, 75);
+            cursor: pointer;
+        }
+        button:hover {
+            background: #c9aac6;
+        }
+        .saldo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #e4b4d2;
+            margin: 20px 0;
+        }
+        .movimientos {
+            margin-top: 20px;
+        }
+        .movimiento {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        .ahorro { color: #d69fb8; }
+        .retiro { color: #bc9b7a; }
+    
